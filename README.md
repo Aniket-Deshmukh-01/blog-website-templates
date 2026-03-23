@@ -13,6 +13,3 @@ Unlike typical polished content, TrueTalks emphasizes authenticity over perfecti
 
 The goal of this platform is to create a safe digital space where ideas, emotions, and perspectives can be shared freely—without judgment or the need to conform to trends.
 
-🚀 Vision
-
-To build a community-driven platform where people connect through real stories, meaningful conversations, and authentic voices.
